@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+grading/
+data/*.db
+data/*.db-*
+data/*.bak
